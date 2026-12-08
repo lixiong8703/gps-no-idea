@@ -32,7 +32,7 @@
 //     - its whole navigation logic is self-reference; criterion 4: #1 gets
 //     better on re-read, #4's lake punch is spent on first read).
 //   - Full pool, per-round reasons and per-criterion coverage check:
-//     ../TOURNAMENT.md
+//     TOURNAMENT.md (in this repository)
 //
 // Champion line (108 chars, 18 words, 108 bytes, ASCII only; measured by
 // script, not by eye):
